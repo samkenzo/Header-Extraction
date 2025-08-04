@@ -1,0 +1,25 @@
+# Create comprehensive .gitignore
+cat > .gitignore << 'EOF'
+# Large model files (use Git LFS instead)
+*.safetensors
+*.pt
+*.bin
+models/*/model.safetensors
+models/*/optimizer.pt
+
+# Large data files
+data/processed/
+*.pkl
+
+# Virtual environment  
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+EOF
