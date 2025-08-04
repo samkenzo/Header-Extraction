@@ -1,0 +1,1126 @@
+[
+  {
+    "headers": {
+      "H1": [
+        {
+          "text": "Methodology",
+          "confidence": 0.478
+        }
+      ],
+      "H2": [],
+      "H3": [],
+      "H4": []
+    },
+    "processing_info": {
+      "processing_time": 0.2,
+      "word_count": 27,
+      "avg_ocr_confidence": 73.6,
+      "image_dimensions": "800x1200",
+      "model_path": "./models/header-classifier-enhanced"
+    },
+    "word_level_predictions": [
+      {
+        "word": "Methodology",
+        "predicted_label": "B-H1",
+        "confidence": 0.478
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.626
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.772
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.634
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.8
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.854
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.757
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.651
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.706
+      },
+      {
+        "word": "Validation",
+        "predicted_label": "O",
+        "confidence": 0.561
+      },
+      {
+        "word": "Implementation",
+        "predicted_label": "O",
+        "confidence": 0.781
+      },
+      {
+        "word": "DataCollection",
+        "predicted_label": "O",
+        "confidence": 0.573
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.747
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.815
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.726
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.864
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.875
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.767
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.852
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.888
+      }
+    ],
+    "header_counts": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 0,
+      "H4": 0
+    },
+    "success": true,
+    "source_file": "doc_000.png",
+    "source_dir": "data/raw_documents/synthetic_docs"
+  },
+  {
+    "headers": {
+      "H1": [
+        {
+          "text": "Intreduction",
+          "confidence": 0.551
+        },
+        {
+          "text": "This",
+          "confidence": 0.602
+        },
+        {
+          "text": "ssome",
+          "confidence": 0.481
+        }
+      ],
+      "H2": [],
+      "H3": [],
+      "H4": []
+    },
+    "processing_info": {
+      "processing_time": 0.23,
+      "word_count": 54,
+      "avg_ocr_confidence": 78.6,
+      "image_dimensions": "800x1200",
+      "model_path": "./models/header-classifier-enhanced"
+    },
+    "word_level_predictions": [
+      {
+        "word": "Intreduction",
+        "predicted_label": "B-H1",
+        "confidence": 0.551
+      },
+      {
+        "word": "This",
+        "predicted_label": "B-H1",
+        "confidence": 0.602
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "B-H1",
+        "confidence": 0.481
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.503
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.717
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.737
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.707
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.813
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.841
+      },
+      {
+        "word": "Performance",
+        "predicted_label": "O",
+        "confidence": 0.754
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.654
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.702
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.826
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.82
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.764
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.872
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.809
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.911
+      },
+      {
+        "word": "Pelated",
+        "predicted_label": "O",
+        "confidence": 0.48
+      },
+      {
+        "word": "Work",
+        "predicted_label": "O",
+        "confidence": 0.764
+      }
+    ],
+    "header_counts": {
+      "H1": 3,
+      "H2": 0,
+      "H3": 0,
+      "H4": 0
+    },
+    "success": true,
+    "source_file": "doc_001.png",
+    "source_dir": "data/raw_documents/synthetic_docs"
+  },
+  {
+    "headers": {
+      "H1": [
+        {
+          "text": "Conclusion",
+          "confidence": 0.562
+        },
+        {
+          "text": "Validation",
+          "confidence": 0.464
+        },
+        {
+          "text": "Sample",
+          "confidence": 0.595
+        },
+        {
+          "text": "Size",
+          "confidence": 0.499
+        }
+      ],
+      "H2": [],
+      "H3": [],
+      "H4": []
+    },
+    "processing_info": {
+      "processing_time": 0.2,
+      "word_count": 38,
+      "avg_ocr_confidence": 77.4,
+      "image_dimensions": "800x1200",
+      "model_path": "./models/header-classifier-enhanced"
+    },
+    "word_level_predictions": [
+      {
+        "word": "Conclusion",
+        "predicted_label": "B-H1",
+        "confidence": 0.562
+      },
+      {
+        "word": "Validation",
+        "predicted_label": "B-H1",
+        "confidence": 0.464
+      },
+      {
+        "word": "Sample",
+        "predicted_label": "B-H1",
+        "confidence": 0.595
+      },
+      {
+        "word": "Size",
+        "predicted_label": "B-H1",
+        "confidence": 0.499
+      },
+      {
+        "word": "DataCollection",
+        "predicted_label": "O",
+        "confidence": 0.575
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.847
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.812
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.89
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.91
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.872
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.906
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.923
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.901
+      },
+      {
+        "word": "Conclusion",
+        "predicted_label": "O",
+        "confidence": 0.657
+      },
+      {
+        "word": "Error",
+        "predicted_label": "O",
+        "confidence": 0.803
+      },
+      {
+        "word": "Handling",
+        "predicted_label": "O",
+        "confidence": 0.899
+      },
+      {
+        "word": "DataCollection",
+        "predicted_label": "O",
+        "confidence": 0.871
+      },
+      {
+        "word": "\u2018Technical",
+        "predicted_label": "O",
+        "confidence": 0.884
+      },
+      {
+        "word": "Details",
+        "predicted_label": "O",
+        "confidence": 0.891
+      },
+      {
+        "word": "Pesults",
+        "predicted_label": "O",
+        "confidence": 0.565
+      }
+    ],
+    "header_counts": {
+      "H1": 4,
+      "H2": 0,
+      "H3": 0,
+      "H4": 0
+    },
+    "success": true,
+    "source_file": "doc_002.png",
+    "source_dir": "data/raw_documents/synthetic_docs"
+  },
+  {
+    "headers": {
+      "H1": [
+        {
+          "text": "Literature",
+          "confidence": 0.53
+        },
+        {
+          "text": "Review",
+          "confidence": 0.527
+        },
+        {
+          "text": "Performance",
+          "confidence": 0.478
+        },
+        {
+          "text": "Discussion",
+          "confidence": 0.474
+        },
+        {
+          "text": "Pesults",
+          "confidence": 0.44
+        }
+      ],
+      "H2": [],
+      "H3": [],
+      "H4": []
+    },
+    "processing_info": {
+      "processing_time": 0.18,
+      "word_count": 23,
+      "avg_ocr_confidence": 79.9,
+      "image_dimensions": "800x1200",
+      "model_path": "./models/header-classifier-enhanced"
+    },
+    "word_level_predictions": [
+      {
+        "word": "Literature",
+        "predicted_label": "B-H1",
+        "confidence": 0.53
+      },
+      {
+        "word": "Review",
+        "predicted_label": "B-H1",
+        "confidence": 0.527
+      },
+      {
+        "word": "Performance",
+        "predicted_label": "B-H1",
+        "confidence": 0.478
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.675
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.842
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.85
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.866
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.907
+      },
+      {
+        "word": "Pelated",
+        "predicted_label": "O",
+        "confidence": 0.456
+      },
+      {
+        "word": "Work",
+        "predicted_label": "O",
+        "confidence": 0.67
+      },
+      {
+        "word": "Discussion",
+        "predicted_label": "B-H1",
+        "confidence": 0.474
+      },
+      {
+        "word": "Pesults",
+        "predicted_label": "B-H1",
+        "confidence": 0.44
+      },
+      {
+        "word": "Performance",
+        "predicted_label": "O",
+        "confidence": 0.772
+      },
+      {
+        "word": "DataCollection",
+        "predicted_label": "O",
+        "confidence": 0.572
+      },
+      {
+        "word": "Technical",
+        "predicted_label": "O",
+        "confidence": 0.831
+      },
+      {
+        "word": "Details",
+        "predicted_label": "O",
+        "confidence": 0.826
+      },
+      {
+        "word": "Methodology",
+        "predicted_label": "O",
+        "confidence": 0.754
+      },
+      {
+        "word": "Background",
+        "predicted_label": "O",
+        "confidence": 0.66
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.693
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.775
+      }
+    ],
+    "header_counts": {
+      "H1": 5,
+      "H2": 0,
+      "H3": 0,
+      "H4": 0
+    },
+    "success": true,
+    "source_file": "doc_003.png",
+    "source_dir": "data/raw_documents/synthetic_docs"
+  },
+  {
+    "headers": {
+      "H1": [
+        {
+          "text": "Error",
+          "confidence": 0.428
+        },
+        {
+          "text": "Intreduction",
+          "confidence": 0.454
+        }
+      ],
+      "H2": [],
+      "H3": [],
+      "H4": []
+    },
+    "processing_info": {
+      "processing_time": 0.24,
+      "word_count": 61,
+      "avg_ocr_confidence": 78.3,
+      "image_dimensions": "800x1200",
+      "model_path": "./models/header-classifier-enhanced"
+    },
+    "word_level_predictions": [
+      {
+        "word": "Pesults",
+        "predicted_label": "O",
+        "confidence": 0.629
+      },
+      {
+        "word": "Error",
+        "predicted_label": "B-H1",
+        "confidence": 0.428
+      },
+      {
+        "word": "Handling",
+        "predicted_label": "O",
+        "confidence": 0.479
+      },
+      {
+        "word": "Sample",
+        "predicted_label": "O",
+        "confidence": 0.66
+      },
+      {
+        "word": "Size",
+        "predicted_label": "O",
+        "confidence": 0.831
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.728
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.808
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.869
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.919
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.898
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.926
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.919
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.892
+      },
+      {
+        "word": "Discussion",
+        "predicted_label": "O",
+        "confidence": 0.445
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.678
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.853
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.903
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.894
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.914
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.918
+      }
+    ],
+    "header_counts": {
+      "H1": 2,
+      "H2": 0,
+      "H3": 0,
+      "H4": 0
+    },
+    "success": true,
+    "source_file": "doc_004.png",
+    "source_dir": "data/raw_documents/synthetic_docs"
+  },
+  {
+    "headers": {
+      "H1": [
+        {
+          "text": "Intreduction",
+          "confidence": 0.551
+        },
+        {
+          "text": "This",
+          "confidence": 0.602
+        },
+        {
+          "text": "ssome",
+          "confidence": 0.481
+        }
+      ],
+      "H2": [],
+      "H3": [],
+      "H4": []
+    },
+    "processing_info": {
+      "processing_time": 0.23,
+      "word_count": 54,
+      "avg_ocr_confidence": 78.6,
+      "image_dimensions": "800x1200",
+      "model_path": "./models/header-classifier-enhanced"
+    },
+    "word_level_predictions": [
+      {
+        "word": "Intreduction",
+        "predicted_label": "B-H1",
+        "confidence": 0.551
+      },
+      {
+        "word": "This",
+        "predicted_label": "B-H1",
+        "confidence": 0.602
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "B-H1",
+        "confidence": 0.481
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.503
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.717
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.737
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.707
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.813
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.841
+      },
+      {
+        "word": "Performance",
+        "predicted_label": "O",
+        "confidence": 0.754
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.654
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.702
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.826
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.82
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.764
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.872
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.809
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.911
+      },
+      {
+        "word": "Pelated",
+        "predicted_label": "O",
+        "confidence": 0.48
+      },
+      {
+        "word": "Work",
+        "predicted_label": "O",
+        "confidence": 0.764
+      }
+    ],
+    "header_counts": {
+      "H1": 3,
+      "H2": 0,
+      "H3": 0,
+      "H4": 0
+    },
+    "success": true,
+    "source_file": "doc_001.png",
+    "source_dir": "testing/sample_docs"
+  },
+  {
+    "headers": {
+      "H1": [
+        {
+          "text": "Conclusion",
+          "confidence": 0.562
+        },
+        {
+          "text": "Validation",
+          "confidence": 0.464
+        },
+        {
+          "text": "Sample",
+          "confidence": 0.595
+        },
+        {
+          "text": "Size",
+          "confidence": 0.499
+        }
+      ],
+      "H2": [],
+      "H3": [],
+      "H4": []
+    },
+    "processing_info": {
+      "processing_time": 0.2,
+      "word_count": 38,
+      "avg_ocr_confidence": 77.4,
+      "image_dimensions": "800x1200",
+      "model_path": "./models/header-classifier-enhanced"
+    },
+    "word_level_predictions": [
+      {
+        "word": "Conclusion",
+        "predicted_label": "B-H1",
+        "confidence": 0.562
+      },
+      {
+        "word": "Validation",
+        "predicted_label": "B-H1",
+        "confidence": 0.464
+      },
+      {
+        "word": "Sample",
+        "predicted_label": "B-H1",
+        "confidence": 0.595
+      },
+      {
+        "word": "Size",
+        "predicted_label": "B-H1",
+        "confidence": 0.499
+      },
+      {
+        "word": "DataCollection",
+        "predicted_label": "O",
+        "confidence": 0.575
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.847
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.812
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.89
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.91
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.872
+      },
+      {
+        "word": "follows",
+        "predicted_label": "O",
+        "confidence": 0.906
+      },
+      {
+        "word": "the",
+        "predicted_label": "O",
+        "confidence": 0.923
+      },
+      {
+        "word": "header",
+        "predicted_label": "O",
+        "confidence": 0.901
+      },
+      {
+        "word": "Conclusion",
+        "predicted_label": "O",
+        "confidence": 0.657
+      },
+      {
+        "word": "Error",
+        "predicted_label": "O",
+        "confidence": 0.803
+      },
+      {
+        "word": "Handling",
+        "predicted_label": "O",
+        "confidence": 0.899
+      },
+      {
+        "word": "DataCollection",
+        "predicted_label": "O",
+        "confidence": 0.871
+      },
+      {
+        "word": "\u2018Technical",
+        "predicted_label": "O",
+        "confidence": 0.884
+      },
+      {
+        "word": "Details",
+        "predicted_label": "O",
+        "confidence": 0.891
+      },
+      {
+        "word": "Pesults",
+        "predicted_label": "O",
+        "confidence": 0.565
+      }
+    ],
+    "header_counts": {
+      "H1": 4,
+      "H2": 0,
+      "H3": 0,
+      "H4": 0
+    },
+    "success": true,
+    "source_file": "doc_002.png",
+    "source_dir": "testing/sample_docs"
+  },
+  {
+    "headers": {
+      "H1": [
+        {
+          "text": "Literature",
+          "confidence": 0.53
+        },
+        {
+          "text": "Review",
+          "confidence": 0.527
+        },
+        {
+          "text": "Performance",
+          "confidence": 0.478
+        },
+        {
+          "text": "Discussion",
+          "confidence": 0.474
+        },
+        {
+          "text": "Pesults",
+          "confidence": 0.44
+        }
+      ],
+      "H2": [],
+      "H3": [],
+      "H4": []
+    },
+    "processing_info": {
+      "processing_time": 0.23,
+      "word_count": 23,
+      "avg_ocr_confidence": 79.9,
+      "image_dimensions": "800x1200",
+      "model_path": "./models/header-classifier-enhanced"
+    },
+    "word_level_predictions": [
+      {
+        "word": "Literature",
+        "predicted_label": "B-H1",
+        "confidence": 0.53
+      },
+      {
+        "word": "Review",
+        "predicted_label": "B-H1",
+        "confidence": 0.527
+      },
+      {
+        "word": "Performance",
+        "predicted_label": "B-H1",
+        "confidence": 0.478
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.675
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.842
+      },
+      {
+        "word": "body",
+        "predicted_label": "O",
+        "confidence": 0.85
+      },
+      {
+        "word": "textcontent",
+        "predicted_label": "O",
+        "confidence": 0.866
+      },
+      {
+        "word": "that",
+        "predicted_label": "O",
+        "confidence": 0.907
+      },
+      {
+        "word": "Pelated",
+        "predicted_label": "O",
+        "confidence": 0.456
+      },
+      {
+        "word": "Work",
+        "predicted_label": "O",
+        "confidence": 0.67
+      },
+      {
+        "word": "Discussion",
+        "predicted_label": "B-H1",
+        "confidence": 0.474
+      },
+      {
+        "word": "Pesults",
+        "predicted_label": "B-H1",
+        "confidence": 0.44
+      },
+      {
+        "word": "Performance",
+        "predicted_label": "O",
+        "confidence": 0.772
+      },
+      {
+        "word": "DataCollection",
+        "predicted_label": "O",
+        "confidence": 0.572
+      },
+      {
+        "word": "Technical",
+        "predicted_label": "O",
+        "confidence": 0.831
+      },
+      {
+        "word": "Details",
+        "predicted_label": "O",
+        "confidence": 0.826
+      },
+      {
+        "word": "Methodology",
+        "predicted_label": "O",
+        "confidence": 0.754
+      },
+      {
+        "word": "Background",
+        "predicted_label": "O",
+        "confidence": 0.66
+      },
+      {
+        "word": "This",
+        "predicted_label": "O",
+        "confidence": 0.693
+      },
+      {
+        "word": "ssome",
+        "predicted_label": "O",
+        "confidence": 0.775
+      }
+    ],
+    "header_counts": {
+      "H1": 5,
+      "H2": 0,
+      "H3": 0,
+      "H4": 0
+    },
+    "success": true,
+    "source_file": "doc_003.png",
+    "source_dir": "testing/sample_docs"
+  }
+]
